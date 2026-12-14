@@ -1,0 +1,7 @@
+aiohttp
+sqlalchemy[asyncio]
+asyncpg
+bcrypt
+PyJWT
+pydantic[email]
+python-dotenv
